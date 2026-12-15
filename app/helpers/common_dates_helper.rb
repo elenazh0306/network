@@ -1,0 +1,2 @@
+module CommonDatesHelper
+end
