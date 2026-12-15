@@ -1,0 +1,8 @@
+<h1><%= @contact.name %></h1>
+<p><%= @contact.company %>, <%= @contact.job_position %> </p>
+
+<%= link_to "Edit", edit_contact_path(@contact) %>
+<%= link_to "Delete", contact_path(@contact),
+      data: { turbo_method: :delete,
+              turbo_confirm: "Are you sure?" } %>
+<%= link_to "Back", contacts_path %>

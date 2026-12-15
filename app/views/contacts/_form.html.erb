@@ -1,0 +1,16 @@
+<%= form_with model: contact do |f| %>
+  <% contact.errors.full_messages.each do |message| %>
+    <p><%= message %></p>
+  <% end %>
+
+  <%= f.label :name %>
+  <%= f.text_field :name %>
+
+  <%= f.label :company %>
+  <%= f.text_field :company %>
+
+  <%= f.label :job_position %>
+  <%= f.text_field :job_position %>
+
+  <%= f.submit %>
+<% end %>
