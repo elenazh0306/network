@@ -8,7 +8,7 @@ Rails.application.routes.draw do
   root to: "contacts#index"
   resources :contacts
 
-  resources :interests
+  resources :interests, except: [:index]
 
   resources :common_dates
 

@@ -3,6 +3,7 @@ class ContactsController < ApplicationController
 
   def index
     @contacts = Contact.all
+    @interests = Interest.all
   end
 
   def show

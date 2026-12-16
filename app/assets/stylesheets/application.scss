@@ -1,2 +1,10 @@
+@import "config/colors";
 @import "bootstrap";
 @import "font-awesome";
+@import "config/fonts";
+@import "components/index";
+@import "pages/index";
+
+body {
+  background-color: $pistachio;
+}

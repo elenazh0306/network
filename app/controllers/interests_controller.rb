@@ -1,12 +1,5 @@
 class InterestsController < ApplicationController
-  before_action :set_interest, only: [:show, :edit, :update, :destroy]
-
-  def index
-    @interests = Interest.all
-  end
-
-  def show
-  end
+  before_action :set_interest, only: [:edit, :update, :destroy]
 
   def new
     @interest = Interest.new

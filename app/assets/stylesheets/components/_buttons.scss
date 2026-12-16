@@ -1,0 +1,36 @@
+.buttons-card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 40%;
+
+}
+
+.button-link {
+  text-decoration: none;
+}
+
+.btn-glass {
+  border-radius: 6px;
+  padding: 6px 8px;
+  background: rgba($peach, 0.7);
+  -webkit-backdrop-filter: blur(10px) saturate(160%); // для Safari
+  backdrop-filter: blur(10px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  box-shadow:
+    0 0 16px rgba($clay, 0.3),                // тень под кнопкой
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);     // блик сверху
+  transition: background 0.2s, transform 0.2s;
+
+  &:hover {
+
+    background: rgba($peach, 0.9);
+    box-shadow: none;
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}

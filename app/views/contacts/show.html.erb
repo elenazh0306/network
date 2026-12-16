@@ -1,8 +1,12 @@
-<h1><%= @contact.name %></h1>
-<p><%= @contact.company %>, <%= @contact.job_position %> </p>
-
-<%= link_to "Edit", edit_contact_path(@contact) %>
-<%= link_to "Delete", contact_path(@contact),
-      data: { turbo_method: :delete,
-              turbo_confirm: "Are you sure?" } %>
-<%= link_to "Back", contacts_path %>
+<div class="profile-card">
+  <h1><%= @contact.name %></h1>
+  <p><%= @contact.company %>, <%= @contact.job_position %> </p>
+  <div class="buttons-card">
+    <%= link_to "✏️", edit_contact_path(@contact), class: "button-link" %>
+    <%= link_to "🗑️", contact_path(@contact),
+          data: { turbo_method: :delete,
+                  turbo_confirm: "Are you sure?" },
+                  class: "button-link" %>
+    <%= link_to "🔙", contacts_path, class: "button-link" %>
+  </div>
+</div>

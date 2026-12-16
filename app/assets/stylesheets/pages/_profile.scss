@@ -1,0 +1,28 @@
+.profile-card {
+  width: 60dvh;
+  height: auto;
+  margin: 12px auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: $ivory;
+  border: solid 2px $eucalyptus;
+  border-radius: 12px;
+}
+
+// not used
+.profile-list {
+  width: 80dvh;
+  height: auto;
+  margin: 12px auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: $ivory;
+  border: solid 2px $eucalyptus;
+  border-radius: 12px;
+}
