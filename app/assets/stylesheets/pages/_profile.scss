@@ -12,6 +12,12 @@
   border-radius: 12px;
 }
 
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 // not used
 .profile-list {
   width: 80dvh;

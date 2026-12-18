@@ -1,5 +1,15 @@
 <div class="basic-card">
-  <h1><%= @contact.name %></h1>
+  <div class="profile-header">
+    <h1><%= @contact.name %></h1>
+    <div>
+      <%= link_to edit_contact_path(@contact), class: "button-link" do %>
+        <i class="fa-regular fa-pen-to-square"></i>
+      <% end %>
+      <%= link_to contact_path(@contact), data: { turbo_method: :delete, turbo_confirm: "Are you sure?" }, class: "button-link" do %>
+        <i class="fa-solid fa-xmark"></i>
+      <% end %>
+    </div>
+  </div>
   <p><%= @contact.company %>, <%= @contact.job_position %> </p>
   <h4>Notes</h4>
   <p><%= @contact.comments %></p>
@@ -10,11 +20,6 @@
     <%= social_icon("linkedin", @contact.linkedin) %>
   </div>
   <div class="buttons-card">
-    <%= link_to "✏️", edit_contact_path(@contact), class: "button-link" %>
-    <%= link_to "🗑️", contact_path(@contact),
-          data: { turbo_method: :delete,
-                  turbo_confirm: "Are you sure?" },
-                  class: "button-link" %>
     <%= link_to "🔙", contacts_path, class: "button-link" %>
   </div>
 </div>
