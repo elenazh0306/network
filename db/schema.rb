@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_15_052012) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_18_065633) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -46,6 +46,12 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_15_052012) do
     t.text "comments"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "place_of_birth"
+    t.string "place_of_living"
+    t.string "means_of_contact"
+    t.string "insta"
+    t.string "fb"
+    t.string "linkedin"
   end
 
   create_table "interests", force: :cascade do |t|

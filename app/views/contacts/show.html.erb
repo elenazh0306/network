@@ -1,6 +1,16 @@
-<div class="profile-card">
+<div class="basic-card">
   <h1><%= @contact.name %></h1>
   <p><%= @contact.company %>, <%= @contact.job_position %> </p>
+  <h4>Notes</h4>
+  <p><%= @contact.comments %></p>
+  <h4>Socials</h4>
+  <div>
+    <% if @contact.insta.nil? %>
+      <i class="fa-brands fa-instagram"></i>
+    <% else %>
+      <i class="fa-brands fa-instagram social-active"></i>
+    <% end %>
+  </div>
   <div class="buttons-card">
     <%= link_to "✏️", edit_contact_path(@contact), class: "button-link" %>
     <%= link_to "🗑️", contact_path(@contact),

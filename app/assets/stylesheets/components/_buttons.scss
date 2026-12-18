@@ -19,18 +19,24 @@
   border: 1px solid rgba(255, 255, 255, 0.6);
 
   box-shadow:
-    0 0 16px rgba($clay, 0.3),                // тень под кнопкой
-    inset 0 1px 0 rgba(255, 255, 255, 0.7);     // блик сверху
-  transition: background 0.2s, transform 0.2s;
+    inset -2px -3px 0 rgba($clay, 0.5),
+    inset 2px 3px 0 rgba(255, 255, 255, 0.5);
+  transition: box-shadow 0.2s, transform 0.2s;
 
   &:hover {
 
     background: rgba($peach, 0.9);
-    box-shadow: none;
+    box-shadow:
+      inset -1px -1px 0 rgba($clay, 0.5),
+      inset 1px 2px 0 rgba($clay, 0.5);
     transform: translateY(-2px);
   }
 
   &:active {
     transform: translateY(0);
   }
+}
+
+.social-active {
+  color: red;
 }

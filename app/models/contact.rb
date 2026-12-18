@@ -6,4 +6,6 @@ class Contact < ApplicationRecord
 
   has_many :contact_common_dates, dependent: :destroy
   has_many :common_dates, through: :contact_common_dates
+
+  validates :name, presence: true
 end
