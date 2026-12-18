@@ -3,6 +3,7 @@
   justify-content: space-around;
   align-items: center;
   width: 40%;
+  padding: 12px 6px;
 
 }
 
@@ -38,5 +39,11 @@
 }
 
 .social-active {
-  color: red;
+  color: $clay-dark;
+  font-size: 1.75rem;
+}
+
+.social-inactive {
+  color: rgba($clay-dark, 0.4);
+  font-size: 1.75rem;
 }

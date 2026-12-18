@@ -4,12 +4,10 @@
   <h4>Notes</h4>
   <p><%= @contact.comments %></p>
   <h4>Socials</h4>
-  <div>
-    <% if @contact.insta.nil? %>
-      <i class="fa-brands fa-instagram"></i>
-    <% else %>
-      <i class="fa-brands fa-instagram social-active"></i>
-    <% end %>
+  <div class="buttons-card">
+    <%= social_icon("instagram", @contact.insta) %>
+    <%= social_icon("facebook", @contact.fb) %>
+    <%= social_icon("linkedin", @contact.linkedin) %>
   </div>
   <div class="buttons-card">
     <%= link_to "✏️", edit_contact_path(@contact), class: "button-link" %>
